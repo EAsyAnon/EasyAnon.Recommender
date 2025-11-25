@@ -1,0 +1,281 @@
+/* CSV RecommendationView Component Styles */
+
+.recommendationTableContainer {
+  margin-top: 1.5rem;
+  margin-bottom: 2rem;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th, 
+.table td {
+  padding: 0.75rem;
+  vertical-align: top;
+}
+
+.tableStriped tbody tr:nth-of-type(odd) {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.tableBordered {
+  border: 1px solid #dee2e6;
+}
+
+.tableBordered th,
+.tableBordered td {
+  border: 1px solid #dee2e6;
+}
+
+.tableDark {
+  color: #fff;
+  background-color: #343a40;
+}
+
+/* Progress indicator styles */
+.progressContainer {
+  background-color: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.progressHeader {
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.progressHeader h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.progressDescription {
+  color: #566573;
+  margin: 0;
+}
+
+.progressTracker {
+  margin-bottom: 1rem;
+}
+
+.progressSteps {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.progressStep {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.stepIndicator {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f8f9fa;
+  border: 2px solid #e9ecef;
+  color: #6c757d;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.active .stepIndicator {
+  background-color: #e5f5ff;
+  border-color: #3498db;
+  color: #3498db;
+}
+
+.completed .stepIndicator {
+  background-color: #3498db;
+  border-color: #3498db;
+  color: white;
+}
+
+.stepContent {
+  flex-grow: 1;
+}
+
+.stepName {
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 0.25rem;
+}
+
+.active .stepName {
+  color: #3498db;
+}
+
+.stepStatus {
+  font-size: 0.85rem;
+  color: #6c757d;
+}
+
+.active .stepStatus {
+  color: #3498db;
+}
+
+.progressBarContainer {
+  height: 8px;
+  background-color: #e9ecef;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-top: 1rem;
+}
+
+.progressBar {
+  height: 100%;
+  background-color: #3498db;
+  border-radius: 4px;
+  transition: width 0.4s ease;
+}
+
+/* Visualization section styles */
+.recommendationContainer {
+  margin-top: 2rem;
+  background-color: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.recommendationContainer .heading {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+}
+
+/* Risk Reduction Visualization */
+.riskReductionVisualization {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.riskComparison {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.riskIndicator {
+  width: 100px;
+  height: 250px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background-color: #f9f9f9;
+  position: relative;
+  overflow: hidden;
+}
+
+.riskLevel {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #ff6b6b;
+  transition: height 0.5s ease;
+}
+
+.riskIndicator.before .riskLevel {
+  background-color: #ff6b6b;
+}
+
+.riskIndicator.after .riskLevel {
+  background-color: #5cb85c;
+}
+
+.riskLabel {
+  position: absolute;
+  bottom: -40px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 0.9rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.arrow {
+  font-size: 2rem;
+  color: #666;
+}
+
+.riskSummary {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.summaryCard {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  padding: 1rem;
+  flex: 1;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.summaryCard h4 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+  color: #333;
+}
+
+.summaryCard .metric {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.summaryCard:nth-child(1) .metric {
+  color: #5cb85c;
+}
+
+.summaryCard:nth-child(2) .metric {
+  color: #4287f5;
+}
+
+.summaryCard:nth-child(3) .metric {
+  color: #f0ad4e;
+}
+
+.summaryCard .description {
+  font-size: 0.8rem;
+  color: #666;
+}
+
+@media (min-width: 768px) {
+  .progressSteps {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  
+  .progressStep {
+    flex-direction: column;
+    text-align: center;
+    flex: 1;
+  }
+  
+  .stepContent {
+    min-width: 120px;
+  }
+}
+

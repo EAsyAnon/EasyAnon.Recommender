@@ -1,0 +1,477 @@
+/* CSV AttributeRatingView Component Styles */
+
+/* Progress indicator styles */
+.progressContainer {
+  background-color: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.progressHeader {
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.progressHeader h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.progressDescription {
+  color: #566573;
+  margin: 0;
+}
+
+.progressTracker {
+  margin-bottom: 1rem;
+}
+
+.progressSteps {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.progressStep {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.stepIndicator {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f8f9fa;
+  border: 2px solid #e9ecef;
+  color: #6c757d;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.active .stepIndicator {
+  background-color: #e5f5ff;
+  border-color: #3498db;
+  color: #3498db;
+}
+
+.completed .stepIndicator {
+  background-color: #3498db;
+  border-color: #3498db;
+  color: white;
+}
+
+.stepContent {
+  flex-grow: 1;
+}
+
+.stepName {
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 0.25rem;
+}
+
+.active .stepName {
+  color: #3498db;
+}
+
+.stepStatus {
+  font-size: 0.85rem;
+  color: #6c757d;
+}
+
+.active .stepStatus {
+  color: #3498db;
+}
+
+.progressBarContainer {
+  height: 8px;
+  background-color: #e9ecef;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-top: 1rem;
+}
+
+.progressBar {
+  height: 100%;
+  background-color: #3498db;
+  border-radius: 4px;
+  transition: width 0.4s ease;
+}
+
+@media (min-width: 768px) {
+  .progressSteps {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  
+  .progressStep {
+    flex-direction: column;
+    text-align: center;
+    flex: 1;
+  }
+  
+  .stepContent {
+    min-width: 120px;
+  }
+}
+
+/* Classification section styling */
+.classificationHeader {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.classificationHeader h2 {
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: #566573;
+  line-height: 1.6;
+}
+
+/* Table styling */
+.attributeRatingTable {
+  margin: 0 0 1.5rem 0;
+  padding-top: 0;
+  overflow-x: auto;
+  border-radius: 8px;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.styledTable {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background-color: #fff;
+  color: #333;
+  overflow: hidden;
+}
+
+.styledTable thead {
+  background-color: white;
+  border-bottom: 1px solid #eaecef;
+}
+
+.styledTable th {
+  text-align: center;
+  font-weight: 600;
+  padding: 14px 12px;
+  color: #495057;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+.styledTable th:first-child {
+  text-align: left;
+}
+
+.styledTable td {
+  padding: 12px;
+  border-bottom: 1px solid #eaecef;
+  vertical-align: middle;
+  text-align: center;
+}
+
+.styledTable td:first-child {
+  text-align: left;
+}
+
+.styledTable tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.styledTable tbody tr:nth-child(even) {
+  background-color: #f9f9fb;
+}
+
+.columnName {
+  font-weight: 500;
+  color: #2c3e50;
+  padding-left: 4px;
+}
+
+/* Checkbox styling */
+.checkboxCell {
+  text-align: center;
+}
+
+.checkboxWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.styledCheckbox {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+  margin: 0;
+  padding: 0;
+  border: none;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  outline: none;
+}
+
+.styledCheckbox:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.checkboxLabel {
+  position: relative;
+  cursor: pointer;
+  height: 24px;
+  width: 24px;
+  background-color: #f5f5f7;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+  display: inline-block;
+}
+
+.identifierCheck {
+  background-color: rgba(231, 76, 60, 0.1);
+  border: 1px solid rgba(231, 76, 60, 0.3);
+}
+
+.quasiCheck {
+  background-color: rgba(243, 156, 18, 0.1);
+  border: 1px solid rgba(243, 156, 18, 0.3);
+}
+
+.sensitiveCheck {
+  background-color: rgba(142, 68, 173, 0.1);
+  border: 1px solid rgba(142, 68, 173, 0.3);
+}
+
+.targetCheck {
+  background-color: rgba(46, 204, 113, 0.1);
+  border: 1px solid rgba(46, 204, 113, 0.3);
+}
+
+.styledCheckbox:checked + .identifierCheck {
+  background-color: #e74c3c;
+  border-color: #e74c3c;
+}
+
+.styledCheckbox:checked + .quasiCheck {
+  background-color: #f39c12;
+  border-color: #f39c12;
+}
+
+.styledCheckbox:checked + .sensitiveCheck {
+  background-color: #8e44ad;
+  border-color: #8e44ad;
+}
+
+.styledCheckbox:checked + .targetCheck {
+  background-color: #2ecc71;
+  border-color: #2ecc71;
+}
+
+.checkboxLabel:after {
+  content: "";
+  position: absolute;
+  display: none;
+  left: 9px;
+  top: 5px;
+  width: 6px;
+  height: 12px;
+  border: solid #ffffff;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  background: transparent;
+}
+
+.styledCheckbox:checked + .checkboxLabel:after {
+  display: block;
+}
+
+/* Range input styling */
+.rangeCell {
+  text-align: center;
+  width: 120px;
+}
+
+.rangeHolder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+}
+
+.styledRange {
+  width: 100%;
+  height: 4px;
+  background: #e9ecef;
+  border-radius: 5px;
+  outline: none;
+  appearance: none;
+  cursor: pointer;
+}
+
+.styledRange::-webkit-slider-thumb {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #3498db;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.rangeValue {
+  font-size: 0.8rem;
+  color: #495057;
+}
+
+/* Two columns layout */
+.twoCols {
+  margin-top: 0;
+  position: relative;
+  z-index: 1;
+}
+
+/* Classification cards styling */
+.classificationCards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.classificationCard {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  padding: 1.5rem;
+  width: calc(50% - 0.75rem);
+  display: flex;
+  align-items: flex-start;
+}
+
+.cardIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  margin-right: 1rem;
+  flex-shrink: 0;
+}
+
+.cardIcon i {
+  font-size: 1.2rem;
+  color: white;
+}
+
+.identifier {
+  background-color: #e74c3c;
+}
+
+.quasi {
+  background-color: #f39c12;
+}
+
+.sensitive {
+  background-color: #8e44ad;
+}
+
+.target {
+  background-color: #2ecc71;
+}
+
+.cardContent {
+  flex: 1;
+}
+
+.cardContent h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.cardContent p {
+  font-size: 0.9rem;
+  color: #566573;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.scaleExplanation {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  margin-bottom: 2rem;
+  background-color: #f8f9fa;
+  padding: 1.2rem;
+  border-radius: 8px;
+}
+
+.scaleItem h4 {
+  font-size: 1rem;
+  color: #2c3e50;
+  margin-bottom: 0.3rem;
+  display: flex;
+  align-items: center;
+}
+
+.scaleBadge {
+  display: inline-block;
+  background-color: #3498db;
+  color: white;
+  font-size: 0.7rem;
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  margin-left: 0.5rem;
+}
+
+.scaleItem p {
+  font-size: 0.9rem;
+  color: #566573;
+  margin: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .styledTable th,
+  .styledTable td {
+    padding: 10px 8px;
+  }
+  
+  .classificationCard {
+    width: 100%;
+  }
+  
+  .scaleExplanation {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+

@@ -1,0 +1,358 @@
+/* hide original element */
+.jcf-hidden {
+  display: block !important;
+  position: absolute !important;
+  left: -9999px !important; /* change to right: -9999px on RTL sites */
+}
+/* custom checkbox styles */
+.chk-area {
+  border: 1px solid #777;
+  margin: 0 10px 0 0;
+  float: left;
+  width: 20px;
+  height: 20px;
+}
+.chk-checked {
+  background: #aaf;
+}
+.chk-focus {
+  border-color: #f00;
+}
+.chk-disabled {
+  background: #eee;
+}
+.jcf-label-disabled {
+  color: #ccc;
+}
+/* custom radio styles */
+.rad-area {
+  border: 1px solid #777;
+  border-radius: 10px;
+  margin: 0 10px 0 0;
+  float: left;
+  width: 20px;
+  height: 20px;
+}
+.rad-checked {
+  background: #aaf;
+}
+.rad-focus {
+  border-color: #f00;
+}
+.rad-disabled {
+  background: #eee;
+}
+/* custom select styles */
+.select-area {
+  border: 1px solid #777;
+  position: relative;
+  cursor: default;
+  height: 26px;
+  float: left;
+}
+.select-focus {
+  border-color: #f00;
+}
+.select-area .center {
+  float: left;
+  padding: 3px 10px;
+}
+.select-disabled {
+  background: #eee;
+}
+.select-area .select-opener {
+  position: relative;
+  background: #777;
+  float: right;
+  height: 26px;
+  width: 20px;
+}
+.select-options {
+  white-space: nowrap;
+  position: absolute;
+  overflow: hidden;
+  background: #fff;
+}
+.select-options .drop-holder {
+  border: 1px solid #777;
+  overflow: hidden;
+  height: 1%;
+}
+.select-options ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.select-options ul li {
+  width: 100%;
+  float: left;
+}
+.select-options ul a {
+  text-decoration: none;
+  padding: 5px 10px;
+  display: block;
+  cursor: default;
+  color: #000;
+  height: 1%;
+}
+.select-options .item-selected a,
+.select-options a:hover {
+  text-decoration: none;
+  background: #007;
+  color: #fff;
+}
+/* select options optgroup example styles */
+.select-options .optgroup {
+  clear: both;
+}
+.select-options .optgroup strong {
+  display: block;
+  padding: 5px;
+}
+.select-options .optgroup ul a {
+  padding-left: 30px;
+}
+/* multiple select styles */
+.select-multiple-area {
+  border: 1px solid #777;
+  clear: both;
+}
+.select-multiple-area .multiple-list {
+  border: none;
+  position: static;
+}
+.select-multiple-area .multiple-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.select-multiple-area .multiple-list li {
+  margin: 0;
+}
+.select-multiple-area .multiple-list a:hover {
+  text-decoration: none;
+  background: #fff;
+  color: #000;
+}
+.select-multiple-area .multiple-list a {
+  display: block;
+  cursor: default;
+  padding: 5px;
+  color: #000;
+}
+.select-multiple-area .multiple-list .item-selected a {
+  background: #007;
+  color: #fff;
+}
+.select-multiple-area .multiple-list .optgroup strong {
+  display: block;
+  padding: 5px;
+}
+.select-multiple-area .multiple-list .optgroup a {
+  padding-left: 30px;
+}
+.select-disabled .multiple-list .item-selected a {
+  background: #777;
+}
+.live-example fieldset .select-multiple-area .scrollable-area-wrapper {
+  margin: 0;
+}
+/* textarea example styles (optional) */
+.text-block .control-wrapper {
+  border: 1px solid #777;
+  float: left;
+}
+.text-block textarea {
+  font-size: 12px;
+  width: 500px;
+  height: 150px;
+  float: left;
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.live-example fieldset .text-block .scrollable-area-wrapper {
+  margin: 0;
+}
+/* custom file input */
+.file-area .jcf-input-wrapper {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+}
+
+.file-area .jcf-input-wrapper .jcf-wrap {
+  position: absolute;
+}
+
+.file-area .jcf-upload-button {
+  border: 2px solid #092ecc;
+  border-radius: 8px;
+  padding: 10px;
+  color: #fff;
+  background-color: #092ecc;
+  height: 48px;
+  width: 100%;
+  max-width: 48px;
+  margin-left: 15px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.file-area.no-file .jcf-upload-button {
+  background-color: transparent;
+  color: #092ecc;
+}
+
+.file-area .jcf-fake-input {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 10px 15px;
+  width: 100%;
+  height: 48px;
+}
+.file-disabled .jcf-upload-button {
+  border-color: #eee;
+  background-color: #eee;
+  color: #777;
+}
+.file-disabled .jcf-fake-input {
+  border-color: #eee;
+  color: #aaa;
+}
+/* custom scrollbars styles */
+.scrollable-area-wrapper {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+.scrollable-area-wrapper .hscrollbar,
+.scrollable-area-wrapper .vscrollbar {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 20px;
+}
+.scrollable-area-wrapper .hscroll-left,
+.scrollable-area-wrapper .vscroll-up,
+.scrollable-area-wrapper .vscroll-down {
+  background: url(../../../../Adnan/AmbassadeDeLaRepublique/markup/images/btn-prev.png)
+    no-repeat;
+  width: 20px;
+  height: 30px;
+  float: left;
+}
+.scrollable-area-wrapper .hscroll-right {
+  float: right;
+  background: url(../../../../Adnan/AmbassadeDeLaRepublique/markup/images/btn-next.png)
+    no-repeat;
+  width: 20px;
+  height: 30px;
+}
+.scrollable-area-wrapper .hscroll-line,
+.scrollable-area-wrapper .vscroll-line {
+  background: url(../../../../Adnan/AmbassadeDeLaRepublique/markup/images/bg-scroll.png)
+    no-repeat;
+  width: 668px;
+  float: left;
+}
+.scrollable-area-wrapper .hscroll-slider,
+.scrollable-area-wrapper .vscroll-slider {
+  background: url(../../../../Adnan/AmbassadeDeLaRepublique/markup/images/btn-scroll.png)
+    no-repeat;
+  width: 21px;
+  height: 49px;
+}
+.scrollable-area-wrapper .hscrollbar {
+  position: static;
+  height: 20px;
+  top: auto;
+}
+.scrollable-area-wrapper .hscroll-line {
+  height: 15px;
+  width: auto;
+}
+/* misc styles */
+.controls-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.controls-list li {
+  margin: 0 0 10px;
+  overflow: hidden;
+  width: 100%;
+}
+.controls-list label {
+  margin: 0 10px 0 0;
+  float: left;
+}
+.controls-list label.demo-label span {
+  font: bold 11px "Courier New", Courier, monospace;
+  color: #007;
+}
+.controls-list select {
+  width: 150px;
+}
+.live-example fieldset {
+  font-size: 14px;
+  line-height: 20px;
+  border: 1px solid #ddd;
+  display: block;
+  padding: 15px;
+  margin: 0 0 15px;
+}
+.live-example fieldset legend {
+  font-style: italic;
+  color: #000;
+}
+.live-example fieldset .scrollable-area-wrapper {
+  margin: 0 0 20px;
+}
+.scrollable-area {
+  background: #ffe;
+  overflow: auto;
+  height: 200px;
+  width: 400px;
+}
+.anyscrollable .text,
+.hscrollable .text {
+  width: 600px;
+}
+.file-list .row {
+  overflow: hidden;
+  margin: 0 0 10px;
+  width: 100%;
+}
+.file-list .flip .jcf-fake-input {
+  float: right;
+}
+.test-select {
+  width: 123px;
+}
+.select-options li.default {
+  display: none;
+}
+ul.thumbnails {
+  list-style: none;
+  font-size: 50px;
+  line-height: 150px;
+  text-align: center;
+  float: left;
+  padding: 0;
+  margin: 0;
+}
+ul.thumbnails li {
+  background: #eee;
+  display: inline;
+  float: left;
+  margin: 15px;
+  width: 150px;
+  height: 150px;
+}
+.btn-disabled {
+  background: #aaa !important;
+}

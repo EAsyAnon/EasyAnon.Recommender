@@ -1,0 +1,37 @@
+{
+  "version_meta_scheme": 1.0.0,
+  "version_meta_extractor": 1.0.0,
+  "dataset_hash": "beb50835db93e2c0b7ba667459a3ef8b102ee8e8a3570da748cdf322b102c7ad",
+
+  "fields": {
+    {
+      "name": "age"
+      "type": "numerical"
+      "order": "yes"
+      "statistics": {
+        "mean": 35.2,
+        "median": 0,
+        "std_dev": 0,
+        "min": 18,
+        "max": 70,
+        "count": 1000
+        "missing": 5
+      }
+    }
+
+    {
+      "name": "sex"
+      "type": "categorical"
+      "order": "no"
+      "statistics": {
+        "counts": {
+          "male": 50,
+          "female": 45,
+          "other": 5
+        },
+        "missing": 0
+      }
+    }
+  }
+}
+ 

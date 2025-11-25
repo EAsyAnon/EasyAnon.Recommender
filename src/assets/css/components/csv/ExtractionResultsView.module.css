@@ -1,0 +1,822 @@
+/* CSV ExtractionResultsView Component Styles */
+
+/* Progress indicator styles */
+.progressContainer {
+  background-color: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+/* Progress header */
+.progressHeader {
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.progressHeader h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.progressDescription {
+  color: #566573;
+  margin: 0;
+}
+
+.progressTracker {
+  margin-bottom: 1rem;
+}
+
+.progressSteps {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.progressStep {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.stepIndicator {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f8f9fa;
+  border: 2px solid #e9ecef;
+  color: #6c757d;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.active .stepIndicator {
+  background-color: #e5f5ff;
+  border-color: #3498db;
+  color: #3498db;
+}
+
+.completed .stepIndicator {
+  background-color: #3498db;
+  border-color: #3498db;
+  color: white;
+}
+
+.stepContent {
+  flex-grow: 1;
+}
+
+.stepName {
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 0.25rem;
+}
+
+.active .stepName {
+  color: #3498db;
+}
+
+.stepStatus {
+  font-size: 0.85rem;
+  color: #6c757d;
+}
+
+.active .stepStatus {
+  color: #3498db;
+}
+
+.progressBarContainer {
+  height: 8px;
+  background-color: #e9ecef;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-top: 1rem;
+}
+
+.progressBar {
+  height: 100%;
+  background-color: #3498db;
+  border-radius: 4px;
+  transition: width 0.4s ease;
+}
+
+/* Dashboard summary cards */
+.dashboardSummary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.summaryCard {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  padding: 1.25rem;
+  display: flex;
+  align-items: center;
+}
+
+.summaryIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 1rem;
+  color: white;
+  font-size: 1.5rem;
+}
+
+.summaryIcon.numeric {
+  background-color: #3498db;
+}
+
+.summaryIcon.categorical {
+  background-color: #e74c3c;
+}
+
+.summaryIcon.total {
+  background-color: #2ecc71;
+}
+
+.summaryIcon.rows {
+  background-color: #9b59b6;
+}
+
+.summaryContent h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0 0 0.25rem 0;
+  color: #2c3e50;
+}
+
+.summaryContent p {
+  margin: 0;
+  color: #7f8c8d;
+  font-size: 0.9rem;
+}
+
+/* Visualization section */
+.visualizationSection {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.visualizationHeader {
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.visualizationHeader h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.visualizationHeader p {
+  color: #566573;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.visualizationContainer {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 992px) {
+  .visualizationContainer {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.chartContainer {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  padding: 1.25rem;
+}
+
+.chartContainerFullWidth {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  padding: 1.25rem;
+  grid-column: 1 / -1; /* Span all columns */
+}
+
+.chartContainer h3 {
+  font-size: 1.1rem;
+  margin: 0 0 1rem 0;
+  color: #2c3e50;
+  font-weight: 600;
+  text-align: center;
+}
+
+.chart {
+  min-height: 200px;
+}
+
+.chartSelector {
+  margin-bottom: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.fieldSelector {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid #dce1e5;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  color: #2c3e50;
+}
+
+/* Numeric chart */
+.chartInfo {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.statItem {
+  text-align: center;
+}
+
+.statLabel {
+  display: block;
+  font-size: 0.8rem;
+  color: #7f8c8d;
+  margin-bottom: 0.25rem;
+}
+
+.statValue {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #2c3e50;
+}
+
+.rangeVisualization {
+  margin-top: 2rem;
+}
+
+.rangeBar {
+  height: 8px;
+  background-color: #e9ecef;
+  border-radius: 4px;
+  position: relative;
+  margin: 1.5rem 0;
+}
+
+.rangeIndicator {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  background-color: #3498db;
+  border-radius: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border: 2px solid white;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.minValue, .maxValue {
+  position: absolute;
+  top: 15px;
+  font-size: 0.8rem;
+  color: #7f8c8d;
+}
+
+.minValue {
+  left: 0;
+  transform: translateX(-50%);
+}
+
+.maxValue {
+  right: 0;
+  transform: translateX(50%);
+}
+
+/* Categorical chart */
+.distributionChart {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.distributionBar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.barLabel {
+  width: 80px;
+  font-size: 0.85rem;
+  color: #2c3e50;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.barContainer {
+  flex: 1;
+  height: 28px;
+  background-color: #e9ecef;
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+}
+
+.barFill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.5s ease;
+}
+
+.barPercentage {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.75rem;
+  color: white;
+  text-shadow: 0 1px 1px rgba(0,0,0,0.2);
+  white-space: nowrap;
+}
+
+@media (min-width: 768px) {
+  .progressSteps {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  
+  .progressStep {
+    flex-direction: column;
+    text-align: center;
+    flex: 1;
+  }
+  
+  .stepContent {
+    min-width: 120px;
+  }
+}
+
+/* Correlation Matrix */
+.correlationContainer {
+  margin-top: 1rem;
+}
+
+.correlationMatrix {
+  display: flex;
+  flex-direction: column;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid #eaecef;
+  margin-bottom: 1rem;
+}
+
+.correlationRow {
+  display: flex;
+}
+
+.correlationCell {
+  padding: 8px;
+  min-width: 60px;
+  text-align: center;
+  border-right: 1px solid #eaecef;
+  border-bottom: 1px solid #eaecef;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.correlationCell.emptyCell {
+  background-color: #f8f9fa;
+}
+
+.correlationCell.headerCell,
+.correlationCell.rowHeader {
+  font-weight: 600;
+  background-color: #f8f9fa;
+}
+
+.correlationHeader {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.correlationLegend {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.correlationScale {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 300px;
+  margin-bottom: 0.5rem;
+}
+
+.scaleLabel {
+  font-size: 0.85rem;
+  width: 30px;
+}
+
+.scaleLabel.negative {
+  text-align: right;
+  color: #e74c3c;
+}
+
+.scaleLabel.positive {
+  text-align: left;
+  color: #3498db;
+}
+
+.gradientBar {
+  flex-grow: 1;
+  height: 16px;
+  margin: 0 10px;
+  background-color: #fff;
+  border: 1px solid #eaecef;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.gradient {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, #e74c3c, #ffffff, #3498db);
+}
+
+.scaleDescription {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 300px;
+  font-size: 0.8rem;
+}
+
+.negativeDesc {
+  color: #e74c3c;
+}
+
+.positiveDesc {
+  color: #3498db;
+}
+
+.noCorrelation {
+  color: #7f8c8d;
+}
+
+/* Data Type Distribution Pie Chart */
+.dataTypeDistribution {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.pieChartContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+@media (min-width: 768px) {
+  .pieChartContainer {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+
+.pieChart {
+  position: relative;
+}
+
+.pieBackground {
+  fill: #f8f9fa;
+  stroke: none;
+}
+
+.pieSlice {
+  fill: transparent;
+  stroke-width: 20;
+  transform: rotate(-90deg);
+  transform-origin: center;
+  transition: stroke-dasharray 0.8s ease;
+}
+
+.numericSlice {
+  stroke: #3498db;
+}
+
+.categoricalSlice {
+  stroke: #e74c3c;
+}
+
+.pieLegend {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.colorBox {
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+}
+
+.numericColor {
+  background-color: #3498db;
+}
+
+.categoricalColor {
+  background-color: #e74c3c;
+}
+
+.legendText {
+  display: flex;
+  flex-direction: column;
+}
+
+.legendLabel {
+  font-weight: 500;
+  color: #2c3e50;
+}
+
+.legendValue {
+  font-size: 0.85rem;
+  color: #7f8c8d;
+}
+
+/* Completeness Visualization */
+.dataQualityContainer {
+  margin-top: 1.5rem;
+}
+
+.completenessChart {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  padding: 1.25rem;
+}
+
+.completenessChart h3 {
+  font-size: 1.1rem;
+  margin: 0 0 0.5rem 0;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.completenessDescription {
+  font-size: 0.9rem;
+  color: #7f8c8d;
+  margin-bottom: 1.25rem;
+}
+
+.completenessGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.completenessRow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.fieldName {
+  width: 150px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #2c3e50;
+}
+
+.completenessBarContainer {
+  flex-grow: 1;
+  height: 20px;
+  background-color: #ecf0f1;
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+}
+
+.completenessBar {
+  height: 100%;
+  background-color: #2ecc71;
+  border-radius: 4px;
+  transition: width 0.5s ease;
+}
+
+.completenessValue {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.8rem;
+  color: #2c3e50;
+  font-weight: 500;
+}
+
+.moreFields {
+  text-align: center;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #7f8c8d;
+  font-style: italic;
+}
+
+/* Outlier Detection Visualization */
+.outlierDetection {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  padding: 1.5rem;
+  margin-top: 2rem;
+}
+
+.outlierContainer {
+  margin-top: 1.5rem;
+}
+
+.boxPlotRow {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  gap: 1rem;
+}
+
+.boxPlotContainer {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.boxPlot {
+  height: 30px;
+  position: relative;
+  margin: 0 10px;
+}
+
+.rangeLine {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: #95a5a6;
+  transform: translateY(-50%);
+}
+
+.box {
+  position: absolute;
+  top: 20%;
+  height: 60%;
+  background-color: #3498db;
+  border-radius: 2px;
+}
+
+.medianLine {
+  position: absolute;
+  top: 0;
+  width: 2px;
+  height: 100%;
+  background-color: #e74c3c;
+}
+
+.outlierDot {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #e74c3c;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+}
+
+.boxPlotLabels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.7rem;
+  color: #7f8c8d;
+  padding: 0 10px;
+}
+
+.noNumericData {
+  text-align: center;
+  padding: 2rem 0;
+  color: #7f8c8d;
+  font-style: italic;
+}
+
+.noDataMessage {
+  text-align: center;
+  padding: 2rem 0;
+  color: #7f8c8d;
+  font-style: italic;
+}
+
+.noDataMessage p {
+  margin: 0;
+}
+
+/* Tab Navigation Styles */
+.viewTabs {
+  margin-top: 2rem;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+}
+
+.tabNavigation {
+  display: flex;
+  border-bottom: 1px solid #eaecef;
+}
+
+.tabBtn {
+  padding: 1rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #7f8c8d;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex: 1;
+  text-align: center;
+  border-bottom: 3px solid transparent;
+  outline: none;
+}
+
+.tabBtn i {
+  margin-right: 0.5rem;
+}
+
+.tabBtn:hover {
+  color: #3498db;
+  background-color: #f8f9fa;
+}
+
+.tabBtn.active {
+  color: #3498db;
+  border-bottom: 3px solid #3498db;
+  background-color: #f8f9fa;
+}
+
+.tablesTabContent {
+  padding: 1.5rem;
+}
+
+/* Make tables more responsive */
+.resultsTable {
+  overflow-x: auto;
+  margin-bottom: 2rem;
+}
+
+.resultsTable table {
+  min-width: 100%;
+}
+
+@media (max-width: 768px) {
+  .tabBtn {
+    padding: 0.75rem 1rem;
+    font-size: 0.9rem;
+  }
+  
+  .tabBtn i {
+    margin-right: 0.25rem;
+  }
+}
+

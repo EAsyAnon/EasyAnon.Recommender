@@ -1,0 +1,12 @@
+/* Shared transition effects */
+
+.fadeEnterActive,
+.fadeLeaveActive {
+  transition: opacity 0.2s ease;
+}
+
+.fadeEnterFrom,
+.fadeLeaveTo {
+  opacity: 0;
+}
+

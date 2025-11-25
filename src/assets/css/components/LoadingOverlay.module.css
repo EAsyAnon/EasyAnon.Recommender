@@ -1,0 +1,60 @@
+/* LoadingOverlay Component Styles */
+@import '../shared/spinner.css';
+@import '../shared/transitions.css';
+
+.loadingOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(255, 255, 255, 0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* z-index is set inline via :style binding */
+  pointer-events: auto; /* Ensures clicks are blocked */
+  will-change: opacity; /* Performance optimization */
+  backdrop-filter: blur(3px); /* Add blur effect for better visibility */
+}
+
+.loadingContainer {
+  text-align: center;
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  min-width: 200px;
+}
+
+.spinner {
+  display: inline-block;
+  width: 50px;
+  height: 50px;
+  border: 4px solid rgba(0, 0, 0, 0.1);
+  border-radius: 50%;
+  border-top-color: #007bff;
+  animation: spin 1s ease-in-out infinite;
+  margin-bottom: 15px;
+}
+
+.loadingMessage {
+  color: #333;
+  font-size: 18px;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Transition effects - using global class names for Vue transitions */
+:global(.fade-enter-active),
+:global(.fade-leave-active) {
+  transition: opacity 0.2s ease;
+}
+
+:global(.fade-enter-from),
+:global(.fade-leave-to) {
+  opacity: 0;
+}
+
